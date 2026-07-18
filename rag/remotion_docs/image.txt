@@ -1,0 +1,38 @@
+TITLE: Remotion Image
+
+Purpose:
+Images are used to build visual scenes in Remotion. They can be displayed individually or combined with text, animations and transitions to create engaging videos.
+
+Common Components:
+- <Img />
+- staticFile()
+
+Typical Uses:
+- Display photographs
+- Background images
+- Logos
+- Illustrations
+
+Example:
+
+<Img
+  src={staticFile("image1.jpg")}
+  style={{
+    width: "100%",
+    height: "100%",
+    objectFit: "cover",
+  }}
+/>
+
+Guidelines:
+- Use high-resolution images whenever possible.
+- Maintain the aspect ratio to avoid distortion.
+- Use objectFit="cover" for full-screen videos.
+- Optimize image size for better rendering performance.
+
+Best Practices:
+- Keep image quality consistent throughout the video.
+- Apply smooth animations when introducing images.
+- Avoid stretching or pixelating images.
+- Match image duration with the storyboard timing.
+- Ensure images support the overall visual style of the video.

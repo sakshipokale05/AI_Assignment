@@ -1,0 +1,43 @@
+TITLE: Remotion Best Practices
+
+Purpose:
+Follow these guidelines to generate clean, maintainable and efficient Remotion video code.
+
+Code Structure:
+- Use a single root Composition for each video.
+- Organize the video into multiple Sequences.
+- Keep components modular and reusable.
+- Separate presentation logic from animation logic.
+
+Performance:
+- Use optimized image sizes.
+- Avoid unnecessary re-renders.
+- Keep animations lightweight.
+- Reuse components whenever possible.
+
+Animations:
+- Use spring() for smooth animations.
+- Keep animations subtle unless a high-energy style is requested.
+- Synchronize animations with scene timing.
+
+Timing:
+- Match sequence durations with the storyboard.
+- Calculate frame ranges accurately.
+- Ensure the total duration equals the Composition duration.
+
+Visual Design:
+- Maintain consistent fonts and colors.
+- Avoid overcrowding scenes.
+- Keep text readable.
+- Use transitions that match the selected video style.
+
+Audio:
+- Synchronize music with scene changes.
+- Maintain consistent audio levels.
+- Avoid abrupt starts and stops.
+
+Error Prevention:
+- Validate image paths before rendering.
+- Ensure all required assets exist.
+- Use valid Remotion components.
+- Keep generated code readable and well-formatted.

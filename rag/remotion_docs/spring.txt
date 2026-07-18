@@ -1,0 +1,41 @@
+TITLE: Remotion Spring Animation
+
+Purpose:
+The spring() function creates smooth and natural animations in Remotion. It is commonly used for animating text, images and visual elements with realistic motion.
+
+Common Parameters:
+- frame: Current frame of the animation.
+- fps: Frames per second.
+- config:
+  - damping
+  - stiffness
+  - mass
+
+Typical Uses:
+- Text fade in
+- Image zoom in
+- Title animations
+- Scale animations
+- Smooth entrance effects
+
+Example:
+
+const scale = spring({
+  frame,
+  fps,
+  config: {
+    damping: 12,
+    stiffness: 100,
+  },
+});
+
+Guidelines:
+- Use spring animations for natural movement.
+- Avoid excessive bouncing unless intentionally creating a playful effect.
+- Keep animation durations short to maintain viewer attention.
+- Match animation speed with the video's pacing and style.
+
+Best Practices:
+- Use subtle spring animations for cinematic and corporate videos.
+- Use faster spring animations for upbeat and energetic videos.
+- Combine spring animations with opacity or scale for smooth visual effects.

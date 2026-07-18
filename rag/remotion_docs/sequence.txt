@@ -1,0 +1,29 @@
+TITLE: Remotion Sequence
+
+Purpose:
+A Sequence is used to divide a video into multiple timed scenes. Each Sequence renders its content during a specific frame range, making it easy to build videos from storyboard scenes.
+
+Important Properties:
+- from: Starting frame of the sequence.
+- durationInFrames: Number of frames the sequence remains visible.
+- children: React components rendered within the sequence.
+
+Example:
+
+<Sequence from={0} durationInFrames={90}>
+  <Scene1 />
+</Sequence>
+
+<Sequence from={90} durationInFrames={90}>
+  <Scene2 />
+</Sequence>
+
+<Sequence from={180} durationInFrames={120}>
+  <Scene3 />
+</Sequence>
+
+Guidelines:
+- Use one Sequence for each storyboard scene.
+- Ensure sequences do not overlap unless intentionally creating layered effects.
+- Calculate the starting frame based on the cumulative duration of previous scenes.
+- Match each sequence duration with the storyboard timing.

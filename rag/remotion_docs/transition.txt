@@ -1,0 +1,36 @@
+TITLE: Remotion Transitions
+
+Purpose:
+Transitions create smooth visual changes between consecutive scenes, improving the flow and viewing experience.
+
+Common Transition Types:
+- Fade
+- Cross dissolve
+- Slide
+- Zoom
+- Wipe
+
+Transition Guidelines:
+- Keep transitions consistent with the selected video style.
+- Use subtle transitions for cinematic, romantic and corporate videos.
+- Use dynamic transitions for upbeat, energetic and travel videos.
+- Avoid excessive transitions that distract from the content.
+
+Example Approach:
+Scene 1
+    ↓
+Fade Transition
+    ↓
+Scene 2
+
+Scene 2
+    ↓
+Cross Dissolve
+    ↓
+Scene 3
+
+Best Practices:
+- Transition duration should usually be between 10 and 20 frames.
+- Match transition speed with the pacing of the video.
+- Ensure transitions do not interrupt important visual moments.
+- Prefer smooth transitions over flashy effects unless the style specifically requires them.

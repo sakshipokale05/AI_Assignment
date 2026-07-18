@@ -1,0 +1,29 @@
+TITLE: Remotion Composition
+
+Purpose:
+A Composition defines the root video configuration in Remotion. Every video starts with a Composition.
+
+Important Properties:
+- id: Unique identifier for the composition.
+- component: React component that renders the video.
+- durationInFrames: Total video length in frames.
+- fps: Frames per second.
+- width: Video width in pixels.
+- height: Video height in pixels.
+
+Example:
+
+<Composition
+  id="WeddingVideo"
+  component={WeddingVideo}
+  durationInFrames={300}
+  fps={30}
+  width={1080}
+  height={1920}
+/>
+
+Guidelines:
+- Define only one root composition per video.
+- Choose FPS based on smoothness requirements (commonly 30 FPS).
+- Duration should match the storyboard timing.
+- Use portrait resolution (1080x1920) for reels and shorts.

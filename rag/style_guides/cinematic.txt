@@ -1,0 +1,38 @@
+STYLE: Cinematic
+
+Purpose:
+Create a visually immersive and emotional video with a movie-like appearance.
+
+Visual Characteristics:
+- Wide and balanced compositions
+- Smooth and stable camera movements
+- Rich contrast and warm cinematic color grading
+- Focus on storytelling rather than fast editing
+
+Camera Motion:
+- Slow pan
+- Slow zoom
+- Dolly in
+- Tracking shot
+- Smooth gimbal movement
+
+Pacing:
+Slow to medium.
+
+Transitions:
+- Fade
+- Cross dissolve
+- Match cut
+- Smooth motion transition
+
+Caption Tone:
+Emotional, elegant and storytelling.
+
+Music Style:
+Soft orchestral, piano or cinematic background music.
+
+Editing Notes:
+Allow important moments to stay on screen longer.
+Use natural light and depth of field whenever possible.
+Avoid excessive transitions.
+Maintain continuity between consecutive scenes.

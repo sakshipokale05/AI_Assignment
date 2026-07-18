@@ -1,0 +1,34 @@
+TITLE: Remotion Audio
+
+Purpose:
+Audio enhances the viewing experience by adding background music, narration or sound effects. Remotion provides components to synchronize audio with video scenes.
+
+Common Components:
+- <Audio />
+- <Html5Audio />
+
+Typical Uses:
+- Background music
+- Voice-over narration
+- Sound effects
+- Ambient audio
+
+Example:
+
+<Audio
+  src={staticFile("background.mp3")}
+  volume={0.8}
+/>
+
+Guidelines:
+- Keep background music lower than narration volume.
+- Start and end audio smoothly.
+- Match the music style with the selected video style.
+- Ensure audio duration matches the video duration.
+
+Best Practices:
+- Use calm music for cinematic, emotional and romantic videos.
+- Use energetic music for travel, upbeat and sports videos.
+- Use professional background music for corporate videos.
+- Avoid abrupt audio cuts.
+- Maintain consistent audio levels throughout the video.
